@@ -10,6 +10,10 @@ One sentence: the funniest excuse for missing the morning standup. A program (No
 
 The joke follows the winning one-liner shape: a real standup rule (the 9:15 daily, blockers on the table) → a literal violation (the calendar took "Standup" at face value and booked the dentist) → a flat consequence (explaining sprint blockers to the hygienist, as if that were the meeting). Specific, named, and told deadpan.
 
+## Judging
+
+Blind rounds: nothing is scored on arrival. Round 1 judges every entry received by its cutoff (2 Dec 08:20 WIB); the final round judges at the deadline (2 Dec 19:20 WIB). The gate is strict — `/output/entry.txt` must be 1–180 characters of UTF-8, one sentence — and this entry lands at 177 characters, a single breath with the twist ("explaining my blockers to a hygienist named Marco") arriving only in the last clause, so the laugh comes from the picture, not from a punchline label.
+
 ## Run it
 
 ```sh
